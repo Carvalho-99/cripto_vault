@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+build_temp/
+*.spec
+dist/
+venv/
+.venv/
+
+# NUNCA commitar a chave privada
+privada.pem
+**/privada.pem
+
+# Chave simétrica pessoal
+chave.key
+**/chave.key
